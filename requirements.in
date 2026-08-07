@@ -1,0 +1,6 @@
+stripe
+faker
+pandas
+pyarrow
+google-cloud-storage
+python-dotenv

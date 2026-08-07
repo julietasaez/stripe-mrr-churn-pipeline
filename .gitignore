@@ -1,0 +1,10 @@
+.venv/
+.env
+*.json
+profiles.yml
+__pycache__/
+*.pyc
+target/
+dbt_packages/
+logs/
+.DS_Store
