@@ -1,0 +1,8 @@
+.git/
+.venv/
+dbt_project/
+extraction/dev_tools/
+extraction/generate_fake_data.py
+*.md
+.env
+.env.example
