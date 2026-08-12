@@ -12,15 +12,21 @@ faker==40.36.0
     # via -r requirements.in
 google-api-core==2.34.0
     # via
+    #   google-cloud-bigquery
     #   google-cloud-core
     #   google-cloud-storage
 google-auth==2.56.3
     # via
     #   google-api-core
+    #   google-cloud-bigquery
     #   google-cloud-core
     #   google-cloud-storage
+google-cloud-bigquery==3.43.0
+    # via -r requirements.in
 google-cloud-core==2.6.1
-    # via google-cloud-storage
+    # via
+    #   google-cloud-bigquery
+    #   google-cloud-storage
 google-cloud-storage==3.13.1
     # via -r requirements.in
 google-crc32c==1.8.0
@@ -28,13 +34,25 @@ google-crc32c==1.8.0
     #   google-cloud-storage
     #   google-resumable-media
 google-resumable-media==2.10.1
-    # via google-cloud-storage
+    # via
+    #   google-cloud-bigquery
+    #   google-cloud-storage
 googleapis-common-protos==1.75.1
+    # via
+    #   google-api-core
+    #   grpcio-status
+grpcio==1.83.0
+    # via
+    #   google-api-core
+    #   grpcio-status
+grpcio-status==1.83.0
     # via google-api-core
 idna==3.18
     # via requests
 numpy==2.4.6
     # via pandas
+packaging==26.3
+    # via google-cloud-bigquery
 pandas==3.0.5
     # via -r requirements.in
 proto-plus==1.28.3
@@ -43,6 +61,7 @@ protobuf==7.35.1
     # via
     #   google-api-core
     #   googleapis-common-protos
+    #   grpcio-status
     #   proto-plus
 pyarrow==25.0.0
     # via -r requirements.in
@@ -53,12 +72,15 @@ pyasn1-modules==0.4.2
 pycparser==3.0
     # via cffi
 python-dateutil==2.9.0.post0
-    # via pandas
+    # via
+    #   google-cloud-bigquery
+    #   pandas
 python-dotenv==1.2.2
     # via -r requirements.in
 requests==2.34.2
     # via
     #   google-api-core
+    #   google-cloud-bigquery
     #   google-cloud-storage
     #   stripe
 six==1.17.0
@@ -66,6 +88,8 @@ six==1.17.0
 stripe==15.4.0
     # via -r requirements.in
 typing-extensions==4.16.0
-    # via stripe
+    # via
+    #   grpcio
+    #   stripe
 urllib3==2.7.0
     # via requests
